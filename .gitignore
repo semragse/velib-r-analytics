@@ -1,0 +1,17 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/staging/
+*.Rproj
+
+# Donnees collectees localement (volumineuses, non versionnees)
+data/raw/
+data/processed/
+logs/
+docs/*.pptx
+outputs/figures/*
+outputs/tables/*
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep

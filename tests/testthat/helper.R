@@ -1,0 +1,5 @@
+# Charge les fonctions du projet pour les tests (chemins relatifs a tests/testthat)
+source("../../R/config.R")
+source("../../R/helpers.R")
+source("../../R/cleaning.R")
+source("../../R/transformation.R")
